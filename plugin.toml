@@ -1,0 +1,39 @@
+id = "aohan.service-hops"
+name = "Service Hops"
+version = "0.1.1"
+description = "服务跳转 · 从行首图标按微服务查看 Feign 调用、声明与实现，双向追踪 RocketMQ 和跨服务 HTTP 请求。"
+authors = ["aohan"]
+license = "Apache-2.0"
+categories = ["frameworks", "tools"]
+icon = "icons/service-hops.svg"
+engines.openidea = "^1.26"
+wasm = "dist/plugin.wasm"
+activation = ["on-command:*", "on-language:java", "on-language:vue", "on-language:javascript", "on-language:typescript", "on-language:tsx", "on-language:jsx", "on-language:python"]
+
+[capabilities]
+required = ["project.read", "editor.read"]
+
+[capabilities.reasons]
+"project.read" = "在当前工作空间内查找源码和服务名，打开选中的代码位置。"
+"editor.read" = "识别编辑器中的调用和端点，提供行首图标与光标导航。"
+
+[[contributes.commands]]
+id = "jump"
+title = "跳转到关联服务"
+category = "Service Hops"
+
+[[contributes.providers]]
+kinds = ["gutter-actions", "definition"]
+languages = ["java", "vue", "javascript", "typescript", "tsx", "jsx", "python"]
+
+[[contributes.markerIcons]]
+id = "feign"
+icon = "icons/feign.svg"
+
+[[contributes.markerIcons]]
+id = "rocketmq"
+icon = "icons/rocketmq.svg"
+
+[[contributes.markerIcons]]
+id = "http"
+icon = "icons/http.svg"
