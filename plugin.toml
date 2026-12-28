@@ -1,8 +1,8 @@
-id = "aohan.service-hops"
+id = "xywang.service-hops"
 name = "Service Hops"
 version = "0.1.1"
 description = "服务跳转 · 从行首图标按微服务查看 Feign 调用、声明与实现，双向追踪 RocketMQ 和跨服务 HTTP 请求。"
-authors = ["aohan"]
+authors = ["xywang"]
 license = "Apache-2.0"
 categories = ["frameworks", "tools"]
 icon = "icons/service-hops.svg"
