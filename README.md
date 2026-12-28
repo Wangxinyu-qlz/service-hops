@@ -1,22 +1,18 @@
 # Service Hops · 服务跳转
 
-[下载安装包 / Download](https://github.com/Wangxinyu-qlz/service-hops/releases/latest) · [示例工程 / Demo](demo)
+**简体中文** · [English](README.en.md)　|　[下载安装包](https://github.com/Wangxinyu-qlz/service-hops/releases/latest)
 
-## 概览 / Overview
+## 概览
 
 Service Hops 让你在 OpenIDEA 中沿着请求或消息跳转到另一个服务的源码。打开包含各服务源码的父目录，点击编辑器行号旁的图标，就能按服务名搜索并选择目标。无需启动服务，也无需连接注册中心、网关或消息队列。
 
-Service Hops lets you follow a request or message across services in OpenIDEA. Open the parent folder containing the services’ source code, then click an icon in the editor gutter to search for a destination by service name. You can explore the code without starting the services or connecting to a registry, gateway or message broker.
+| 图标 | 跳转方式 |
+| --- | --- |
+| ![Feign](icons/feign.svg) Feign | 在 Java 调用点、Feign 接口声明和服务端实现之间跳转。 |
+| ![HTTP](icons/http.svg) HTTP | 从 Vue、JS、TS 或 Java 请求跳到 Spring 或 FastAPI 处理方法，也可反查调用方。 |
+| ![RocketMQ](icons/rocketmq.svg) RocketMQ | 在 Topic 相同且 Tag 匹配的生产者和消费者之间双向跳转。 |
 
-| 图标 / Icon | 跳转方式 | Where you can jump |
-| --- | --- | --- |
-| ![Feign](icons/feign.svg) Feign | 在 Java 调用点、Feign 接口声明和服务端实现之间跳转。 | Jump between Java call sites, Feign interface declarations and server implementations. |
-| ![HTTP](icons/http.svg) HTTP | 从 Vue、JS、TS 或 Java 请求跳到 Spring 或 FastAPI 处理方法，也可反查调用方。 | Follow a Vue, JS, TS or Java request to a Spring or FastAPI handler, or find callers from the handler. |
-| ![RocketMQ](icons/rocketmq.svg) RocketMQ | 在 Topic 相同且 Tag 匹配的生产者和消费者之间双向跳转。 | Navigate between producers and consumers with the same topic and matching tags. |
-
-**试一试 / Try it** · 打开 [demo](demo)，点击 [Checkout.java 第 7 行](demo/gateway/src/main/java/sample/Checkout.java#L7) 旁的蓝色 F，选择 `StockClient.find` 查看接口声明，或选择 `StockController.get` 查看实现。
-
-Open [demo](demo) and click the blue F beside [line 7 of Checkout.java](demo/gateway/src/main/java/sample/Checkout.java#L7). Choose `StockClient.find` for the interface declaration or `StockController.get` for the implementation.
+**试一试** · 打开 [demo](demo)，点击 [Checkout.java 第 7 行](demo/gateway/src/main/java/sample/Checkout.java#L7) 旁的蓝色 F，选择 `StockClient.find` 查看接口声明，或选择 `StockController.get` 查看实现。
 
 ## 使用方法
 
