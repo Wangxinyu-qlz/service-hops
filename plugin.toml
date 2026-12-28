@@ -1,6 +1,6 @@
 id = "xywang.service-hops"
 name = "Service Hops"
-version = "0.1.2"
+version = "0.1.3"
 description = """
 点击编辑器行号旁的图标，按服务名选择跳转目标。只需打开包含各服务源码的父目录，无需启动服务。
 

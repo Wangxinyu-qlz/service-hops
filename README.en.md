@@ -24,7 +24,7 @@ Click a gutter icon to see a searchable list sorted by service name. Each result
 
 ## Installation and demo
 
-1. In OpenIDEA, go to **Settings → Plugins → Manage Plugins → Install Plugin from Package File** and select `xywang.service-hops-0.1.2.oiplugin`. The package is unsigned. It was tested on macOS with OpenIDEA `0.1.63-nightly.20261224` and plugin API 1.26.
+1. In OpenIDEA, go to **Settings → Plugins → Manage Plugins → Install Plugin from Package File** and select `xywang.service-hops-0.1.3.oiplugin`. Download the package signed by `xywang` from GitHub Releases. Local builds are unsigned by default. It was tested on macOS with OpenIDEA `0.1.63-nightly.20261224` and plugin API 1.26.
 2. Allow `project.read` and `editor.read`. Service Hops reads project files and editor snapshots. It requests no network, process execution or project write permissions.
 3. Open [demo](demo). These navigation examples omit framework dependencies and application types. You can try them without compiling anything.
 
