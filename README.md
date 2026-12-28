@@ -1,12 +1,26 @@
 # Service Hops · 服务跳转
 
-在 OpenIDEA 中打开能同时看到各服务源码的父目录。比如工程下有 `projects/web`、`projects/order` 和 `projects/stock`，就打开包含 `projects` 的目录。各模块无需分别启动，也无需连接注册中心、网关或消息队列。
+[下载安装包 / Download](https://github.com/Wangxinyu-qlz/service-hops/releases/latest) · [示例工程 / Demo](demo)
 
-| 行首按钮 | 出现位置 | 点击后可选的目标 |
+## 概览 / Overview
+
+Service Hops 让你在 OpenIDEA 中沿着请求或消息跳转到另一个服务的源码。打开包含各服务源码的父目录，点击编辑器行号旁的图标，就能按服务名搜索并选择目标。无需启动服务，也无需连接注册中心、网关或消息队列。
+
+Service Hops lets you follow a request or message across services in OpenIDEA. Open the parent folder containing the services’ source code, then click an icon in the editor gutter to search for a destination by service name. You can explore the code without starting the services or connecting to a registry, gateway or message broker.
+
+| 图标 / Icon | 跳转方式 | Where you can jump |
 | --- | --- | --- |
-| ![蓝色 F](icons/feign.svg) Feign | Java 客户端接口方法或调用 | 另外两端的声明、调用或服务实现 |
-| ![绿色双箭头](icons/http.svg) 服务 | Spring Controller、FastAPI、Vue/JS/TS 请求、Java HTTP 调用 | 实现对应的 Feign 声明、调用者、前端请求或反方向的服务实现 |
-| ![橙色信封](icons/rocketmq.svg) RocketMQ | 生产者发送、消费者监听或订阅 | 同 Topic 且 Tag 匹配的另一端 |
+| ![Feign](icons/feign.svg) Feign | 在 Java 调用点、Feign 接口声明和服务端实现之间跳转。 | Jump between Java call sites, Feign interface declarations and server implementations. |
+| ![HTTP](icons/http.svg) HTTP | 从 Vue、JS、TS 或 Java 请求跳到 Spring 或 FastAPI 处理方法，也可反查调用方。 | Follow a Vue, JS, TS or Java request to a Spring or FastAPI handler, or find callers from the handler. |
+| ![RocketMQ](icons/rocketmq.svg) RocketMQ | 在 Topic 相同且 Tag 匹配的生产者和消费者之间双向跳转。 | Navigate between producers and consumers with the same topic and matching tags. |
+
+**试一试 / Try it** · 打开 [demo](demo)，点击 [Checkout.java 第 7 行](demo/gateway/src/main/java/sample/Checkout.java#L7) 旁的蓝色 F，选择 `StockClient.find` 查看接口声明，或选择 `StockController.get` 查看实现。
+
+Open [demo](demo) and click the blue F beside [line 7 of Checkout.java](demo/gateway/src/main/java/sample/Checkout.java#L7). Choose `StockClient.find` for the interface declaration or `StockController.get` for the implementation.
+
+## 使用方法
+
+例如，工程下有 `projects/web`、`projects/order` 和 `projects/stock`，就打开包含 `projects` 的目录。
 
 点击行首图标，可搜索的列表按服务名排列，显示角色、代码位置和路由或消息信息。点击一项或用方向键加回车跳转，Esc 取消。没有图标时可以把光标放到调用或方法名所在行，执行 **Service Hops → 跳转到关联服务**。命令可在按键映射中绑定快捷键。
 
