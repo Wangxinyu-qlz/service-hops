@@ -1,7 +1,18 @@
 id = "xywang.service-hops"
 name = "Service Hops"
-version = "0.1.1"
-description = "服务跳转 · 从行首图标按微服务查看 Feign 调用、声明与实现，双向追踪 RocketMQ 和跨服务 HTTP 请求。"
+version = "0.1.2"
+description = """
+点击编辑器行号旁的图标，按服务名选择跳转目标。只需打开包含各服务源码的父目录，无需启动服务。
+
+- **Feign**：在 Java 调用点、接口声明和服务端实现之间跳转。
+- **HTTP**：从 Vue、JS、TS 或 Java 请求跳到 Spring 或 FastAPI 处理方法，也可反查调用方。
+- **RocketMQ**：在 Topic 相同且 Tag 匹配的生产者和消费者之间双向跳转。
+
+Click a gutter icon and choose a destination by service name. Open the parent folder containing your services’ source code. No running services are required.
+
+- **Feign** — Jump between Java call sites, interface declarations and server implementations.
+- **HTTP** — Follow a Vue, JS, TS or Java request to a Spring or FastAPI handler, or find callers from the handler.
+- **RocketMQ** — Navigate between producers and consumers with the same topic and matching tags."""
 authors = ["xywang"]
 license = "Apache-2.0"
 categories = ["frameworks", "tools"]

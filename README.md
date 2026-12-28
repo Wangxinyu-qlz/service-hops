@@ -28,7 +28,7 @@ Java 的 Feign 方法名、实现方法名和 MQ 发送或监听标识也接入�
 
 ## 安装与体验
 
-1. 在 OpenIDEA 的 **设置 → 插件 → 管理插件 → 从插件包文件安装** 选择 `release/xywang.service-hops-0.1.1.oiplugin`。本地开发包未签名。已在 macOS 版 `0.1.63-nightly.20261224` 验证，插件 API 为 1.26。
+1. 在 OpenIDEA 的 **设置 → 插件 → 管理插件 → 从插件包文件安装** 选择 `release/xywang.service-hops-0.1.2.oiplugin`。本地开发包未签名。已在 macOS 版 `0.1.63-nightly.20261224` 验证，插件 API 为 1.26。
 2. 允许 `project.read` 和 `editor.read`。插件只读当前工程文件和编辑器快照，不申请联网、进程执行或项目写入权限。
 3. 打开 [demo](demo) 目录体验。这里的代码是导航样例，省略了框架依赖与业务类型，无需编译。
 
